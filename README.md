@@ -37,7 +37,7 @@ This project allows users to manage books, track borrowed items, and handle libr
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/library-management.git
+git clone https://github.com/PuneethKrishnaS/Library-Management.git
 cd library-management
 ````
 
