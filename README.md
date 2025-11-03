@@ -71,43 +71,8 @@ Backend will start at **[http://localhost:5000](http://localhost:5000)** (or you
 Create a `.env` file inside the `backend` directory and add:
 
 ```env
+MONGO_URI=your mongoDB url 
+JWT_SECRET=supersecretkey
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
 ```
 
-*(Adjust according to your setup.)*
-
----
-
-## 📸 Screenshots
-
-(Add screenshots of your UI here, e.g. login page, book list, admin dashboard)
-
----
-
-## 🤝 Contributing
-
-Pull requests are welcome!
-For major changes, please open an issue first to discuss what you would like to change.
-
----
-
-## 🪪 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-## 💡 Author
-
-**Your Name**
-📧 [your.email@example.com](mailto:your.email@example.com)
-🌐 [Your Portfolio or LinkedIn](https://your-link.com)
-
-```
-
----
-
-Would you like me to make it tailored for a **specific tech stack** (e.g., React + Express + MongoDB) and include sample API routes or database structure? I can expand it into a more detailed README if you want.
-```
